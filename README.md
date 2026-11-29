@@ -1,7 +1,7 @@
 # 🎮 FPGA-based Tetris System
 
 ![Verilog](https://img.shields.io/badge/Language-Verilog-blue)
-![FPGA](https://img.shields.io/badge/Hardware-Altera_DE2--115-red)
+![FPGA](https://img.shields.io/badge/Hardware-Xilinx_Basys_3_(Vivado)-red)
 ![Interface](https://img.shields.io/badge/Interface-VGA_%7C_PS%2F2-green)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
